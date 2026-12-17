@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreshBox by Sugar Valley</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7f8;--card:#fff;--text:#33161f;--accent:#b4235a;--mint:#d7ead0;--line:#ecd3da}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#211016;--card:#321a22;--text:#fbeef1;--accent:#ff7aa8;--mint:#29402c;--line:#54303c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 'Nunito Sans',sans-serif}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.2;margin:0 0 .6em}
+h1{font-size:clamp(2.2rem,7vw,4rem)}
+section{max-width:960px;margin:auto;padding:48px 20px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);border:0;border-radius:99px;padding:12px 26px;font:700 1rem 'Nunito Sans',sans-serif;text-decoration:none;cursor:pointer}
+.box{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:6px solid var(--accent);border-radius:20px;padding:8px}
+.box span{background:var(--mint);border-radius:10px;padding:28px 8px;text-align:center;font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tabs button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:99px;padding:9px 16px;font:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--bg)}
+.flow{list-style:none;padding:0;max-width:420px}
+.flow li{background:var(--card);border:2px solid var(--accent);border-radius:12px;padding:12px;text-align:center}
+.flow li+li{margin-top:34px;position:relative}
+.flow li+li::before{content:"↓";position:absolute;top:-34px;left:50%;color:var(--accent);font-size:1.4rem}
+label{display:block;font-weight:700;margin-top:14px}
+input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit}
+small{display:block;color:var(--accent);min-height:1.4em}
+form{max-width:420px}
+</style>
+</head>
+<body>
+<section class="grid" style="align-items:center">
+  <div>
+    <h1>FreshBox by Sugar Valley</h1>
+    <p>Café-fresh desserts, built at your own table after dinner.</p>
+    <a class="btn" href="#waitlist">Join the waitlist</a>
+  </div>
+  <div class="box" role="img" aria-label="A box with four separate compartments">
+    <span>Waffles or mini pancakes</span><span>Ice cream</span><span>Sauces</span><span>Toppings</span>
+  </div>
+</section>
+
+<section>
+  <h2>The problem</h2>
+  <div class="card">
+    <p>Sugar Valley’s desserts are made fresh on the spot. But most of our customers want dessert after dinner, from about 9 pm, and at home that freshness is hard to keep. A waffle that sits in a closed box turns soft, and ice cream can melt on the way.</p>
+    <p><b>FreshBox</b> solves this by packing each part separately, so the dessert is put together only when you are ready to eat it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>How we are checking the problem</h2>
+  <div class="card">
+    <p>Before we build anything, we are asking Sugar Valley customers three questions:</p>
+    <ol>
+      <li>Have you ever ordered dessert for delivery?</li>
+      <li>Did it arrive soggy, melted or not as fresh as in the café?</li>
+      <li>Would you try a box where the parts are packed separately?</li>
+    </ol>
+    <p>We will share the real results here.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Our team</h2>
+  <div class="grid">
+    <div class="card"><h3>Subhan Imran</h3><p>Group leader and founder of Sugar Valley<br>F2024444006</p></div>
+    <div class="card"><h3>Sehar Anees</h3><p>F2024408203</p></div>
+    <div class="card"><h3>Farah Khan</h3><p>F2024408199</p></div>
+    <div class="card"><h3>Munsif Pirzada</h3><p>F2024376403</p></div>
+    <div class="card"><h3>Ilham Uddin</h3><p>F2024408176</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>The questions that led us here</h2>
+  <div class="grid">
+    <div class="card"><h3>Why?</h3><p>After 9 pm, many people want something sweet, but delivered waffles can turn soggy and ice cream can melt.</p></div>
+    <div class="card"><h3>How?</h3><p>How can a dessert travel home and still feel freshly made? By keeping its parts apart until the moment of eating.</p></div>
+    <div class="card"><h3>What?</h3><p>What can we sell? A box with separate compartments that the customer assembles in minutes.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Idea, implementation, impact</h2>
+  <div class="grid">
+    <div class="card"><h3>Idea</h3><p>A build-your-own dessert box for the after-dinner craving.</p></div>
+    <div class="card"><h3>Implementation</h3><p>Take orders on WhatsApp, prepare fresh, pack cold and warm items separately, and start delivery near Wapda Town from 7 pm.</p></div>
+    <div class="card"><h3>Impact (target)</h3><p>In a 3-month pilot, at least 90% of surveyed customers say their dessert arrived fresh, with no sogginess or melting.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>What kind of innovation is it?</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab">Incremental</button><button role="tab">Radical</button><button role="tab">Disruptive</button><button role="tab">Architectural (ours)</button>
+  </div>
+  <div class="card" id="panel" role="tabpanel" aria-live="polite"></div>
+</section>
+
+<section>
+  <h2>Founder</h2>
+  <div class="card">
+    <h3>Subhan Imran, CEO and founder of Sugar Valley</h3>
+    <p>I act as an <b>entrepreneur</b>: I run my own dessert café, take the financial risk and test new ideas to grow it. An intrapreneur innovates inside someone else’s company, and a manager mainly runs existing operations.</p>
+  </div>
+</section>
+
+<section>
+  <h2>How FreshBox earns money</h2>
+  <ol class="flow">
+    <li>Customer orders a FreshBox</li>
+    <li>Pays box price plus delivery fee</li>
+    <li>We pay for ingredients, packaging and rider</li>
+    <li><b>What remains is our profit</b></li>
+    <li>Profit improves packaging and menu</li>
+  </ol>
+</section>
+
+<section id="waitlist">
+  <h2>Join the waitlist</h2>
+  <form id="form" novalidate>
+    <label for="name">Name</label><input id="name" autocomplete="name"><small></small>
+    <label for="phone">Mobile number (03XXXXXXXXX)</label><input id="phone" type="tel" inputmode="numeric"><small></small>
+    <label for="area">Area</label><input id="area"><small></small>
+    <button class="btn">Join the waitlist</button>
+    <p id="done" role="status"></p>
+  </form>
+</section>
+
+<script>
+const info = [
+  ["Incremental","A small improvement to an existing product, such as a new waffle flavour."],
+  ["Radical","A completely new technology or idea, such as a new way of making frozen desserts."],
+  ["Disruptive","A simpler or cheaper offer that starts in an overlooked market and later challenges leaders."],
+  ["Architectural","Existing parts arranged in a new way. FreshBox belongs here: the waffles, ice cream and sauces are familiar, but we change how they are packed, delivered and assembled."]
+];
+const tabs = document.querySelectorAll('[role=tab]');
+function show(i){
+  tabs.forEach((t,n)=>t.setAttribute('aria-selected', n===i));
+  document.getElementById('panel').innerHTML = `<h3>${info[i][0]}</h3><p>${info[i][1]}</p>`;
+}
+tabs.forEach((t,i)=>t.onclick=()=>show(i));
+show(3);
+
+const rules = {
+  name: [v=>v.length>=3, "Enter at least 3 characters."],
+  phone:[v=>/^03\d{9}$/.test(v), "Enter 11 digits starting with 03."],
+  area: [v=>v.length>=3, "Enter your area."]
+};
+document.getElementById('form').onsubmit = e=>{
+  e.preventDefault();
+  let ok = true;
+  for(const [id,[test,msg]] of Object.entries(rules)){
+    const el = document.getElementById(id), good = test(el.value.trim());
+    el.nextElementSibling.textContent = good ? "" : msg;
+    el.setAttribute('aria-invalid', !good);
+    if(!good) ok = false;
+  }
+  document.getElementById('done').textContent = ok ? "You’re on the list! (Demo only: your details are not sent or saved.)" : "";
+  if(ok) e.target.reset();
+};
+</script>
+</body>
+</html>
